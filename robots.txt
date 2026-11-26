@@ -1,0 +1,3 @@
+# Entorno de ensayo: no indexar.
+User-agent: *
+Disallow: /
